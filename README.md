@@ -1,4 +1,4 @@
-# Sonal Birthday Surprise
+# Birthday Surprise
 
 A responsive React + TypeScript birthday experience with a secret entry, animated cake and candles, floating balloons, interactive notes, a friendship letter, wish button, confetti and a password-protected personal message.
 
