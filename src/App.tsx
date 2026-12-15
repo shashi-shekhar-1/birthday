@@ -191,21 +191,21 @@ export default function App() {
       <Celebration burst={party} />
       <SparkleTrail />
 
-      <div className="floating-decor" aria-hidden="true">
-        <span className="balloon b1">🎈</span>
+      {/* <div className="floating-decor" aria-hidden="true">
+        <span className="balloon b1">🫧</span>
         <span className="balloon b2">🎈</span>
-        <span className="balloon b3">✦</span>
-        <span className="balloon b4">🎈</span>
+        <span className="balloon b3">⭐</span>
+        <span className="balloon b4">💐</span>
         <span className="balloon b5">🎈</span>
-        <span className="balloon b6">🎈</span>
+        <span className="balloon b6">✧</span>
 
         <span className="spark flower-bg f1">✿</span>
         <span className="spark flower-bg f2">❀</span>
-        <span className="spark s1">✦</span>
+        <span className="spark s1">🌸</span>
         <span className="spark s2">✧</span>
-        <span className="spark s3">✦</span>
+        <span className="spark s3">🌺</span>
         <span className="spark s4">✧</span>
-      </div>
+      </div> */}
 
       <FloatingBalloons />
 
@@ -263,7 +263,7 @@ export default function App() {
               <h1>
                 Happy Birthday,
                 <br />
-                <em>Girls!</em>
+                <em>Sonal!</em>
               </h1>
 
               <p className="hero-text">
@@ -699,28 +699,23 @@ export default function App() {
                   <Heart size={17} fill="currentColor" />
                 </div>
 
-                <h3>Dear Girls,</h3>
+                <h3>Dear Sonal,</h3>
+
+
+
 
                 <p>
-                  I don't think you realise how much happiness
-                  your presence adds to the lives around you.
-                  You are genuinely one of those rare people
-                  who can turn a random, ordinary moment into
-                  a memory worth keeping.
+                  I will add here
+                </p>
+
+
+
+                <p>
+                  I will add here
                 </p>
 
                 <p>
-                  I hope you always find reasons to laugh
-                  loudly, dream fearlessly and feel proud
-                  of the person you're becoming. On difficult
-                  days, please be as kind to yourself as you
-                  are to the people you care about.
-                </p>
-
-                <p>
-                  And please, never become so sensible that
-                  you stop being a little silly. The world
-                  has enough serious people already. 😂
+                  I will add here
                 </p>
 
                 <p>
@@ -730,7 +725,7 @@ export default function App() {
 
                 <div className="signoff">
                   With lots of good wishes,
-                  <strong>Shekhar</strong> ♡
+                  <strong>Your Best friend, Shekhar</strong> ♡
                 </div>
               </motion.div>
             )}
@@ -744,18 +739,18 @@ export default function App() {
 
 {/* Feedback Form Section */}
 <section className="message-her-section">
-  <div className="message-her-icon">💌</div>
+  <div className="message-her-icon">😊</div>
 
   <span className="eyebrow">NOW IT'S YOUR TURN</span>
 
-  <h2>
+  <h3>
     Okay, enough about you...
     <br />
     <em>Now tell me something! 🤭</em>
-  </h2>
+  </h3>
 
   <p>
-    I've made all these little surprises for you.
+    Now thats all from my side!!
     Now I want to hear what's going on in your mind.
   </p>
 
@@ -767,11 +762,11 @@ export default function App() {
     whileHover={{ scale: 1.06, y: -4 }}
     whileTap={{ scale: 0.96 }}
   >
-    Write something for me <Heart size={17} />
+    Write something for me Hehe
   </motion.a>
 
   <small>
-    Don't worry, no right or wrong answers. Just be yourself. ♡
+    Don't worry, no right or wrong answers. Just be yourself. 
   </small>
 </section>
 
@@ -780,8 +775,8 @@ export default function App() {
 
           <footer>
             <span>✿ made with care</span>
-            <span>for Girls, on her special day ♡</span>
-            <span>© a little birthday magic</span>
+            <span>for Sonal, on her special day ♡</span>
+          
           </footer>
 
           {/* ALL MODALS */}
@@ -859,23 +854,14 @@ export default function App() {
                     A FRIENDSHIP LETTER
                   </span>
 
-                  <h3>Dear Girls,</h3>
+                  <h3>Dear Sonal,</h3>
 
                   <p>
-                    Happy Birthday! I hope today reminds you
-                    how loved, valued and appreciated you are.
-                    Thank you for all the random conversations,
-                    silly moments, honest talks and memories
-                    that make friendship feel so easy.
+                    Frienship letter
                   </p>
 
                   <p>
-                    I may not say it every day, but I'm
-                    genuinely glad our paths crossed. Keep
-                    chasing the things that make you happy,
-                    keep being your unapologetically wonderful
-                    self, and never doubt that you deserve
-                    good things.
+                    friendship letter
                   </p>
 
                   <p>
@@ -885,7 +871,7 @@ export default function App() {
                   </p>
 
                   <p className="signoff">
-                    Wishing you the happiest year ahead. ♡
+                    Wishing you the happiest year ahead Sonal. ♡
                   </p>
                 </motion.div>
               </motion.div>
@@ -955,9 +941,7 @@ export default function App() {
                     <div className="error-text">{error}</div>
                   )}
 
-                  <small className="password-foot">
-                    psst… it's a name you know ♡
-                  </small>
+                  
                 </motion.div>
               </motion.div>
             )}

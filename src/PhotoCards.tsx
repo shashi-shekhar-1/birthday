@@ -23,14 +23,14 @@ const start: Card[] = [
     emoji: "🎂",
     bg: "linear-gradient(135deg,#fff0c9,#ffd6a5)",
     cap: "Cake time",
-    back: "Aaj jitna chaho utna cake khao 😋",
+    back: "Aaj jitna chaho utna cake khao 😋,Sb kha le ,Aur rkh bhi lena kl ke liye 🎂",
   },
   {
     id: 3,
     emoji: "✨",
     bg: "linear-gradient(135deg,#e3d9ff,#c3b1f5)",
     cap: "Sparkle",
-    back: "Tum jahan jaati ho, wahan chamak aa jaati hai ✨",
+    back: "Kuchh spark jaisa kam kro life me,aise thodi jo hoga",
   },
   {
     id: 4,
@@ -42,10 +42,10 @@ const start: Card[] = [
 ];
 
 const birthdayPhotos = [
-  "/1.jpeg",
-  "/2.jpeg",
-  "/3.jpeg",
-  "/4.jpeg",
+  "/1.jpg",
+  "/2.jpg",
+  "/3.jpg",
+  "/4.jpg",
 ];
 
 const frameDetails = [
@@ -144,115 +144,15 @@ export default function PhotoCards() {
       </div>
 
 
-
-
-      {/* ADDITIONAL THREE ANIMATED PHOTO FRAMES */}
-      {/* <div className="birthday-frames-section">
-
-        <div className="section-heading">
-          <span className="eyebrow">THE BIRTHDAY GIRL ✨</span>
-          <h2>
-            A little more <em>of you</em>
-          </h2>
-          <p>Because today, the spotlight belongs to you 💗</p>
-        </div>
-
-        <div className="birthday-frames-grid">
-          {frameDetails.map((frame, i) => (
-            <motion.div
-              key={frame.id}
-              className={`birthday-frame frame-${i + 1}`}
-              initial={{
-                opacity: 0,
-                y: 80,
-                rotate: i === 1 ? 8 : -8,
-                scale: 0.8,
-              }}
-              whileInView={{
-                opacity: 1,
-                y: 0,
-                rotate: i === 1 ? 3 : i === 0 ? -4 : 4,
-                scale: 1,
-              }}
-              viewport={{ once: true, amount: 0.2 }}
-              transition={{
-                type: "spring",
-                stiffness: 65,
-                damping: 12,
-                delay: i * 0.2,
-              }}
-              animate={{
-                y: [0, -9, 0],
-                rotate: [
-                  i === 1 ? 3 : i === 0 ? -4 : 4,
-                  i === 1 ? 5 : i === 0 ? -2 : 6,
-                  i === 1 ? 3 : i === 0 ? -4 : 4,
-                ],
-              }}
-            >
-              <div className="birthday-frame-inner">
-
-                <span className="birthday-frame-tape" />
-
-                <div className="birthday-frame-photo">
-                  <AnimatePresence mode="wait">
-                    <motion.img
-                      key={photoOrder[i]}
-                      src={birthdayPhotos[photoOrder[i]]}
-                      alt={`Birthday girl photo ${photoOrder[i] + 1}`}
-                      initial={{
-                        opacity: 0,
-                        scale: 1.15,
-                        rotate: -5,
-                        filter: "blur(8px)",
-                      }}
-                      animate={{
-                        opacity: 1,
-                        scale: 1,
-                        rotate: 0,
-                        filter: "blur(0px)",
-                      }}
-                      exit={{
-                        opacity: 0,
-                        scale: 0.85,
-                        rotate: 5,
-                        filter: "blur(8px)",
-                      }}
-                      transition={{ duration: 0.8 }}
-                    />
-                  </AnimatePresence>
-                </div>
-
-                <div className="birthday-frame-caption">
-                  <span>{frame.emoji}</span>
-                  <p>{frame.label}</p>
-                </div>
-
-                <div className="birthday-frame-sparkle">✦</div>
-              </div>
-            </motion.div>
-          ))}
-        </div>
-
-        <p className="birthday-frames-note">
-          Four pictures, endless little memories ♡
-        </p>
-
-      </div> */}
-
-
-
-
-
 {/* ADDITIONAL THREE ANIMATED PHOTO FRAMES */}
 
 <div className="birthday-frames-section">
   <div className="section-heading">
-    <span className="eyebrow">THE BIRTHDAY GIRL ✨</span>
+    <span className="eyebrow">THE BIRTHDAY SONAL ✨</span>
     <h2>
       A little more <em>of you</em>
     </h2>
-    <p>Because today, the spotlight belongs to you 💗</p>
+    <p>Because today, the spotlight belongs to you </p>
   </div>
 
   <div className="birthday-frames-grid">

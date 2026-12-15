@@ -168,8 +168,8 @@ export default function CakeStage({
   };
 
   const heading = {
-    lit: ["Make a wish…", "Aankhein band karo, kuch pyara socho ✨"],
-    out: ["Wish ho gayi! 🌟", "Ab cake kaatne ka time hai!"],
+    lit: ["Make a wish…", "now its time to celebrate your birthdays ✨"],
+    out: ["Wish ho gayi! 🌟", "Ab cake bhi cut kr lo,isme padhna kya hai 😄"],
     cutting: ["Slice, slice… 🔪", "Careful! This cake is too precious!"],
     cut: ["One slice for you! 🍰", "Ab isse serve bhi toh karna hai!"],
     serving: ["Coming right up! 💗", "Special birthday serving, just for you!"],
@@ -363,7 +363,7 @@ export default function CakeStage({
             transition={{ type: "spring", stiffness: 150 }}
           >
             <span>💗</span>
-            <strong>Happy Birthday, Girls!</strong>
+            <strong>Happy Birthday, Sonal</strong>
             <small>One special slice, for one special person!</small>
             <span>🎉 🥳 🎀</span>
           </motion.div>

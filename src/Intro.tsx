@@ -42,15 +42,15 @@ export default function Intro({ onEnter }: { onEnter: () => void }) {
           <div className="env-back" /><div className="env-letter"><Heart size={18} fill="currentColor" /></div>
           <div className="env-front" /><div className="env-flap" /><div className="env-seal">♥</div>
         </div>
-        <p className="script-line">psst… this is for you</p>
-        <h1>Hey, Girls<span className="pink-dot">.</span></h1>
-        <p className="intro-copy">Sabse pehle apne aap ko birthday wish karo 💗<br />Neeche type karo: <b>Happy Birthday to myself</b></p>
+        <p className="script-line">this is for you</p>
+        <h1>Oyee, Sonal<span className="pink-dot">.</span></h1>
+        <p className="intro-copy">Sabse pehle apne aap ko birthday wish karo 🥳<br />Neeche type karo: <b>Happy Birthday to myself</b></p>
         <form onSubmit={submit} className="wish-form">
           <input value={val} onChange={e => { setVal(e.target.value); setErr(false); }} placeholder="Wish yourself here…" autoFocus aria-label="Wish yourself" />
-          <button className="primary-btn" type="submit">Enter the surprise <Heart size={16} fill="currentColor" /></button>
+          <button className="primary-btn" type="submit">Click here </button>
         </form>
         <div className="intro-err">{err ? "Aise nahi 😄 — pehle khud ko wish karo: “Happy Birthday to myself”" : "\u00A0"}</div>
-        <div className="intro-foot">made with a little extra love & a lot of thought</div>
+        <div className="intro-foot">made by your best friend sonal</div>
       </motion.div>
     </motion.div>
   );

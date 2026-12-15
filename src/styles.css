@@ -1195,3 +1195,68 @@ footer{border-top:1px solid #f0e3e1;max-width:1180px;margin:auto;padding:25px 28
 
 
 
+
+
+/* floating balloons */
+
+
+
+.fb-layer {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 999;
+}
+
+.fb {
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+.fb-flower {
+  position: fixed;
+  z-index: 1001;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  will-change: transform, opacity;
+
+  animation: flowerExplosionRain 4.2s ease-out forwards;
+
+  filter: drop-shadow(0 3px 5px #0002);
+}
+
+@keyframes flowerExplosionRain {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0) scale(0.2) rotate(0deg);
+  }
+
+  8% {
+    opacity: 1;
+    transform: translate(
+      var(--dx),
+      var(--dy)
+    ) scale(1.25) rotate(var(--rotation));
+  }
+
+  25% {
+    opacity: 1;
+    transform: translate(
+      calc(var(--dx) * 0.85),
+      calc(var(--dy) + 100px)
+    ) scale(1.1) rotate(calc(var(--rotation) + 180deg));
+  }
+
+  75% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+    transform: translate(
+      calc(var(--dx) * 0.6 + 50px),
+      calc(var(--dy) + 100vh)
+    ) scale(0.65) rotate(720deg);
+  }
+}
