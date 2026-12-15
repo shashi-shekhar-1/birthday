@@ -156,6 +156,23 @@ export default function App() {
     }
   };
 
+
+
+  useEffect(() => {
+  if (stage !== "main") return;
+
+  const audio = new Audio("/music.mp3");
+  audio.loop = true;
+  audio.volume = 0.35;
+
+  audio.play().catch(() => {});
+
+  return () => {
+    audio.pause();
+    audio.currentTime = 0;
+  };
+}, [stage]);
+
   useEffect(() => {
     if (stage !== "main") return;
 
@@ -941,7 +958,9 @@ export default function App() {
                     <div className="error-text">{error}</div>
                   )}
 
-                  
+                  <small className="password-foot">
+                    it's a name you know ♡
+                  </small>
                 </motion.div>
               </motion.div>
             )}

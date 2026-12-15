@@ -43,6 +43,33 @@ export default function FloatingBalloons() {
   const [ps, setPs] = useState<P[]>([]);
   const [flowers, setFlowers] = useState<Flower[]>([]);
 
+// music
+
+
+
+
+// useEffect(() => {
+//   const audio = new Audio("/music.mp3");
+//   audio.loop = true;
+//   audio.volume = 0.35;
+
+//   const playMusic = () => {
+//     audio.play().catch(() => {});
+//   };
+
+//   playMusic();
+
+//   document.addEventListener("click", playMusic, { once: true });
+
+//   return () => {
+//     audio.pause();
+//     document.removeEventListener("click", playMusic);
+//   };
+// }, []);
+
+
+
+
   const id = useRef(0);
   const audioRef = useRef<AudioContext | null>(null);
 
@@ -129,8 +156,8 @@ export default function FloatingBalloons() {
       const noiseGain = ctx.createGain();
 
       noise.buffer = buffer;
-      noiseGain.gain.setValueAtTime(0.5, now);
-      noiseGain.gain.exponentialRampToValueAtTime(0.001, now + 0.1);
+      oscillator.frequency.setValueAtTime(250, now);
+oscillator.frequency.exponentialRampToValueAtTime(35, now + 0.09);
 
       noise.connect(noiseGain);
       noiseGain.connect(ctx.destination);
@@ -181,7 +208,7 @@ export default function FloatingBalloons() {
     const flowerTypes = ["🌸", "🌼", "🌺", "🌷", "💮"];
 
     const newFlowers: Flower[] = Array.from(
-      { length: 45 },
+      { length: 20 },
       () => {
         const angle = Math.random() * Math.PI * 2;
         const distance = 100 + Math.random() * 220;
