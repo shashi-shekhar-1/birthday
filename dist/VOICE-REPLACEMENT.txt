@@ -1,0 +1,1 @@
+Later replace the temporary browser voice with your recording. See README.md for the exact location in src/App.tsx.\n
