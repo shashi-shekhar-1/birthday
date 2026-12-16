@@ -16,19 +16,19 @@ import {
 const notes = [
   {
     title: "A tiny reminder",
-    text: "You make ordinary days feel a little less ordinary. Never forget how wonderfully you are you. 💗"
+    text: "Hamesa aise hi notes bhejte rha kro,bina mange. 💗"
   },
   {
     title: "Official notice 😂",
-    text: "You are hereby ordered to stay happy, eat your favourite food, click a million pictures and stop overthinking at least for 5 minutes."
+    text: "You are hereby ordered to stay happy, eat your dosa(Idhr badhiya wala nhi milega waise), 1-2 photo bhi click kr liya kro and stop overthinking at least for 5 minutes."
   },
   {
     title: "A wish for you",
-    text: "May this year bring you unexpected happiness, kind people, peaceful days and reasons to laugh until your cheeks hurt."
+    text: "May this year bring you unexpected happiness,  peaceful days and reasons to laugh ."
   },
   {
     title: "One more thing",
-    text: "No matter how busy life gets, I hope you never stop being this wonderfully chaotic, kind and completely yourself."
+    text: "Htttttt,koi more thing nhi hai"
   }
 ];
 
@@ -145,7 +145,7 @@ export default function App() {
   };
 
   const unlockMessage = () => {
-    if (password.trim() === "shekhar") {
+    if (password.trim() === "17sep2025") {
       setUnlocked(true);
       setError("");
       setPasswordOpen(false);
@@ -155,6 +155,14 @@ export default function App() {
       setError("Hmm… that's not the secret password. Try once more. 💌");
     }
   };
+
+
+  const lockMessage = () => {
+  setUnlocked(false);
+  setPassword("");
+  setError("");
+  setPasswordOpen(false);
+};
 
 
 
@@ -208,21 +216,7 @@ export default function App() {
       <Celebration burst={party} />
       <SparkleTrail />
 
-      {/* <div className="floating-decor" aria-hidden="true">
-        <span className="balloon b1">🫧</span>
-        <span className="balloon b2">🎈</span>
-        <span className="balloon b3">⭐</span>
-        <span className="balloon b4">💐</span>
-        <span className="balloon b5">🎈</span>
-        <span className="balloon b6">✧</span>
-
-        <span className="spark flower-bg f1">✿</span>
-        <span className="spark flower-bg f2">❀</span>
-        <span className="spark s1">🌸</span>
-        <span className="spark s2">✧</span>
-        <span className="spark s3">🌺</span>
-        <span className="spark s4">✧</span>
-      </div> */}
+      
 
       <FloatingBalloons />
 
@@ -448,13 +442,13 @@ export default function App() {
             <h2>
               The Birthday
               <br />
-              <em>Roast Game 😂</em>
+              <em>Play Game 😂</em>
             </h2>
 
             <p className="roast-intro">
               Let's see how innocent you really are...
               <br />
-              Warning: Your answers may expose you! 🤭
+              Warning: Your answers may expose you!(Hehe) 🤭
             </p>
 
             {!roastFinished ? (
@@ -715,36 +709,55 @@ export default function App() {
                   <Heart size={17} fill="currentColor" />
                 </div>
 
-                <h3>Dear Sonal,</h3>
-
-
-
+                <h3>Oyee Pagliii,</h3>
 
                 <p>
-                  I will add here
+                  Tum bahut special ho mere liye ,smjhi n,aaj tk hm itna chis share nhi kiye hain kisi se,Meri paglii ho tum,I will note interfare in your life ,beleve me,but ignore mt krna kbhi mujhe,
+                   
                 </p>
 
-
+                 <p>
+                  Hmlog kitna lade hain aapas me phir bhi hmari dosti itni strong hai ki hmari dosti me koi bhi cheez kamzor nhi kr skti,itna ladte hain,fir bhi ek ho jate hain,
+                 </p>
 
                 <p>
-                  I will add here
+                 Tum bahut important ho mere liye,hamesa mere sath hi rhna please,agar mujhe granted li tu to dekh lena hm bta rhe hain tumko,
+                 pta hai mere liye tumhi ek insan ho jo roye ho ,
+                 main to akele me bahut baar roya hun,aal jaal soch kr yaha aane se pahle, but kisi ke samne roye hain to wo tum ho,
                 </p>
 
                 <p>
-                  I will add here
-                </p>
-
-                <p>
-                  Stay happy, stay wonderfully you.
-                  You deserve the very best of everything.
+                  Enjoy kro life aur kya,Bina mtlb ke rote mt rhna koi bhi baat ko le kr,Koi bhi baat pe utna mt socha kro,
+                  Tum Bahut achhe ho
                 </p>
 
                 <div className="signoff">
-                  With lots of good wishes,
+                 Dill se Happy Birthday Pagliiii
+                 
+                 <br/>
+                 <strong>Thankyou For Comming In my life🥺☹️</strong> <br/> <br/>
                   <strong>Your Best friend, Shekhar</strong> ♡
+                  <p>Khi kbhi attraction ho jata hai tumse ,Sorry for that, </p>
+                  <br/>
+                  <p>Ab hto yaha se,lock kr do isse,chl httt pagliiiii</p>
                 </div>
               </motion.div>
             )}
+
+{unlocked && (
+  <motion.button
+    className="secret-btn"
+    onClick={lockMessage}
+    whileHover={{ scale: 1.04 }}
+    whileTap={{ scale: 0.96 }}
+    style={{ marginTop: "20px" }}
+  >
+    <LockKeyhole size={16} />
+    Lock this message again
+    <span>🔒</span>
+  </motion.button>
+)}
+
           </section>
 
 
@@ -864,30 +877,30 @@ export default function App() {
                     <X size={18} />
                   </button>
 
-                  <div className="modal-emoji">💗</div>
+                  <div className="modal-emoji">🌸</div>
 
                   <span className="eyebrow">
-                    A FRIENDSHIP LETTER
+                    A LETTER FOR YOU
                   </span>
 
                   <h3>Dear Sonal,</h3>
 
                   <p>
-                    Frienship letter
+                    Be happy, be smiley, be crazy and be yourself. You are one of the most wonderful person I have ever met. I am so lucky to have a friend like you. You are always there for me and I am always there for you. I hope you have a wonderful birthday and a great year ahead.
                   </p>
 
                   <p>
-                    friendship letter
+                    enjoy your day to the fullest and make the most of it. You deserve all the happiness in the world. I hope this year brings you everything you have been wishing for and more. May all your dreams come true and may you achieve all your goals.
                   </p>
 
                   <p>
                     Also, birthday rule: today you are not
                     allowed to say “I'm getting old.”
-                    You're just becoming a limited edition. 😂
+                    You're just becoming a limited edition. 😂🤣😂
                   </p>
 
                   <p className="signoff">
-                    Wishing you the happiest year ahead Sonal. ♡
+                    Wishing you the happiest year ahead ,Sonal. 🎉
                   </p>
                 </motion.div>
               </motion.div>

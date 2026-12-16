@@ -153,6 +153,16 @@ export default function CakeStage({
 
     unlockAudio();
 
+
+
+
+    // Play recorded birthday voice
+const birthdayVoice = new Audio("/audio/birthday.mp3");
+birthdayVoice.volume = 1;
+birthdayVoice.play().catch((err) => {
+  console.log("Voice playback failed:", err);
+});
+
     // Magical serving sound
     noise(0.65, "highpass", 1200, 4500, 0.18);
     thunk(0.45);

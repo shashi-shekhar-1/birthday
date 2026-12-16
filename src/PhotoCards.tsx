@@ -15,8 +15,8 @@ const start: Card[] = [
     id: 1,
     emoji: "🌸",
     bg: "linear-gradient(135deg,#ffd6e0,#ffb3c6)",
-    cap: "Smile queen",
-    back: "Tumhari smile hi sabse badi gift hai 💗",
+    cap: "Smile krna",
+    back: "Bina mtlb ke smile krna bhi shi nhi hai,koi pagal kahega 💗",
   },
   {
     id: 2,
@@ -30,14 +30,14 @@ const start: Card[] = [
     emoji: "✨",
     bg: "linear-gradient(135deg,#e3d9ff,#c3b1f5)",
     cap: "Sparkle",
-    back: "Kuchh spark jaisa kam kro life me,aise thodi jo hoga",
+    back: "Kuchh spark jaisa kam kro bhai life me,aise thodi jo hoga sirf class attend krne se",
   },
   {
     id: 4,
     emoji: "🦋",
     bg: "linear-gradient(135deg,#d5f3ea,#9ccfc4)",
     cap: "Free spirit",
-    back: "Always be this wonderfully you 🦋",
+    back: "Aage padho kuchh nhi hai yahan, 🦋",
   },
 ];
 
@@ -78,7 +78,7 @@ export default function PhotoCards() {
         <h2>
           Photos that <em>feel like magic</em>
         </h2>
-        <p>Card pe tap karo to palat jayega. Apni photos bhi add kar sakti ho!</p>
+        <p>Card pe tap karo to palat jayega. Samjheeee aaap</p>
       </div>
 
       <div className="pc-grid">
@@ -152,7 +152,7 @@ export default function PhotoCards() {
     <h2>
       A little more <em>of you</em>
     </h2>
-    <p>Because today, the spotlight belongs to you </p>
+    <p>Because today, the spotlight belongs to you(Photo ki kmi hote hue yaha pe😂) </p>
   </div>
 
   <div className="birthday-frames-grid">
