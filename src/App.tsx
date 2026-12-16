@@ -284,9 +284,8 @@ export default function App() {
               </h1>
 
               <p className="hero-text">
-                A whole new chapter, a thousand little reasons
-                to smile, and a reminder that the world is
-                better with you in it.
+                Many many Happy returns of the day Sonal! 
+                Be Smile always and stay happy.
               </p>
 
               <div className="hero-actions">

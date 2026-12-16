@@ -362,9 +362,9 @@ export default function CakeStage({
             animate={{ scale: 1, opacity: 1 }}
             transition={{ type: "spring", stiffness: 150 }}
           >
-            <span>💗</span>
+
             <strong>Happy Birthday, Sonal</strong>
-            <small>One special slice, for one special person!</small>
+            <small>Jaldi Jaldi khao Cake</small>
             <span>🎉 🥳 🎀</span>
           </motion.div>
         )}
