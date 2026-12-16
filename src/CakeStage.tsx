@@ -74,7 +74,7 @@ function CakeArt({ out }: { out: boolean }) {
       </div>
 
       <div className="cs-frost" />
-      <div className="cs-name">Girls</div>
+      <div className="cs-name">Sonal</div>
 
       {CANDLES.map((l, i) => (
         <div className="cs-candle" key={i} style={{ left: l }}>

@@ -137,7 +137,7 @@ function Party() {
               transition={{ type: "spring", stiffness: 140, damping: 9, delay: 0.5 + i * 0.07 }}>{ch === " " ? "\u00A0" : ch}</motion.span>
           ))}
         </div>
-        <motion.div className="pt-name" initial={{ scale: 0 }} animate={{ scale: [0, 1.25, 1] }} transition={{ delay: 1.9, duration: 0.7 }}>Girls 🎂</motion.div>
+        <motion.div className="pt-name" initial={{ scale: 0 }} animate={{ scale: [0, 1.25, 1] }} transition={{ delay: 1.9, duration: 0.7 }}>Sonal 🎂</motion.div>
       </motion.div>
     </div>
   );

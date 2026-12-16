@@ -37,7 +37,7 @@ export default function Intro({ onEnter }: { onEnter: () => void }) {
         animate={err ? { x: [0, -12, 12, -9, 9, -4, 0], y: 0, opacity: 1, scale: 1 } : { y: 0, opacity: 1, scale: 1 }}
         transition={{ duration: err ? .5 : .9, type: err ? "tween" : "spring", stiffness: 70 }}>
         <div className="gc-ring" />
-        <div className="tiny-kicker"><Sparkles size={14} /> A LITTLE BIRTHDAY MAGIC <Sparkles size={14} /></div>
+        <div className="tiny-kicker"><Sparkles size={14} /> A LITTLE BIRTHDAY GIFT<Sparkles size={14} /></div>
         <div className={`env3d ${opening ? "open" : ""}`}>
           <div className="env-back" /><div className="env-letter"><Heart size={18} fill="currentColor" /></div>
           <div className="env-front" /><div className="env-flap" /><div className="env-seal">♥</div>
@@ -47,10 +47,10 @@ export default function Intro({ onEnter }: { onEnter: () => void }) {
         <p className="intro-copy">Sabse pehle apne aap ko birthday wish karo 🥳<br />Neeche type karo: <b>Happy Birthday to myself</b></p>
         <form onSubmit={submit} className="wish-form">
           <input value={val} onChange={e => { setVal(e.target.value); setErr(false); }} placeholder="Wish yourself here…" autoFocus aria-label="Wish yourself" />
-          <button className="primary-btn" type="submit">Click here </button>
+          <button className="primary-btn" type="submit">Click here now</button>
         </form>
         <div className="intro-err">{err ? "Aise nahi 😄 — pehle khud ko wish karo: “Happy Birthday to myself”" : "\u00A0"}</div>
-        <div className="intro-foot">made by your best friend sonal</div>
+        <div className="intro-foot">made by your best friend,sonal</div>
       </motion.div>
     </motion.div>
   );
