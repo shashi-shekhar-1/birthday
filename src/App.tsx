@@ -16,7 +16,7 @@ import {
 const notes = [
   {
     title: "A tiny reminder",
-    text: "Hamesa aise hi notes bhejte rha kro,bina mange. 💗"
+    text: "Hamesa aise hi notes bhejte rha kro,bina mange. "
   },
   {
     title: "Official notice 😂",
