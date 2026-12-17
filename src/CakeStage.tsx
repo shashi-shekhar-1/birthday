@@ -374,7 +374,7 @@ birthdayVoice.play().catch((err) => {
           >
 
             <strong>Happy Birthday, Sonal</strong>
-            <small>Jaldi Jaldi khao Cake</small>
+            <small>Jaldi Jaldi khao Cake,aage chalte hain</small>
             <span>🎉 🥳 🎀</span>
           </motion.div>
         )}
