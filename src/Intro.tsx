@@ -50,7 +50,7 @@ export default function Intro({ onEnter }: { onEnter: () => void }) {
           <button className="primary-btn" type="submit">Click here now</button>
         </form>
         <div className="intro-err">{err ? "Aise nahi 😄 — pehle khud ko wish karo: “Happy Birthday to myself”" : "\u00A0"}</div>
-        <div className="intro-foot">made by your best friend,sonal</div>
+        <div className="intro-foot">made by your best friend,Shashi Shekhar</div>
       </motion.div>
     </motion.div>
   );
