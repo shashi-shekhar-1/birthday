@@ -16,7 +16,7 @@ const start: Card[] = [
     emoji: "🌸",
     bg: "linear-gradient(135deg,#ffd6e0,#ffb3c6)",
     cap: "Smile krna",
-    back: "Bina mtlb ke smile krna bhi shi nhi hai,koi pagal kahega 💗",
+    back: "Bina mtlb ke smile krna bhi shi nhi hai,koi pagal kahega 😂",
   },
   {
     id: 2,
