@@ -791,7 +791,7 @@ export default function App() {
     whileHover={{ scale: 1.06, y: -4 }}
     whileTap={{ scale: 0.96 }}
   >
-    Write something for me Hehe
+    Kuchh reply ke liye yhi pe click kijiye
   </motion.a>
 
   <small>
