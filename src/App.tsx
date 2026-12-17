@@ -82,14 +82,14 @@ export default function App() {
       title: "THE CAKE TEST",
       question: "Agar tumhare saamne ek bada sa cake ho, toh kya karogi?",
       options: [
-        "Sabke saath share karungi 🥹",
-        "Pehle khud khaungi, baad mein dekhenge 😋",
+        "Sabke saath share karungi,sorry-karunga 🤣",
+        "Pehle khud khaunga, baad mein dekhenge 😋",
         "Cake mera hai. Door raho! 😈"
       ],
       reactions: [
-        "Awww! Itni shareef? Humein yakeen nahi ho raha 😂",
+        "Ayee jhoothi,jhoot mt bolo 😂",
         "Expected! Cake ke maamle mein koi compromise 🤣",
-        "Cake security team bulao! 🚨"
+        "Achha ,aur kuchhh,nhi nhi bolo tum "
       ]
     },
     {
@@ -97,13 +97,13 @@ export default function App() {
       title: "THE ATTITUDE TEST",
       question: "Agar birthday gift pasand nahi aaya toh?",
       options: [
-        "Smile karke thank you bolungi 😊",
-        "Face expressions sab bata denge 😂",
+        "Smile karke thank you bolunga 😊",
+        "Face expressions sab bata dega(muh latka hua jo rhega) 😂",
         "Gift bhi reject, gift dene wala bhi reject 😭"
       ],
       reactions: [
-        "Oscar-winning acting skills! 🏆",
-        "Tumhara face toh sach ka CCTV hai 😂",
+        "Oscar-winning acting skills!,Sb jhoot hai 🏆",
+        "Tumhara face toh sach ka CCTV hai(pta tha ye baat mujhe waise) 😂",
         "Gift dene se pehle permission leni padegi! 💀"
       ]
     },
@@ -112,14 +112,14 @@ export default function App() {
       title: "THE DRAMA TEST",
       question: "Agar koi tumhe birthday wish karna bhool jaaye toh?",
       options: [
-        "Koi baat nahi, maaf kar dungi 💗",
+        "Koi baat nahi, maaf kar dungi ",
         "Status laga kar yaad dilaungi 😏",
         "Ab us insaan ka naam bhi nahi sunna! 😤"
       ],
       reactions: [
-        "Dil ki achhi ho... kabhi-kabhi! 🥹",
-        "Indirect messages ki queen! 👑",
-        "Breaking news: Ek dosti khatre mein hai! 🚨"
+        "Mujhe to doubt hi lg rha hai,kb kaha bdla liya jayega uska koi gurantee nhi hai 🥹",
+        "7 crore 👑",
+        "Achha, mtlb Bs name bolna khud se, sun na nhi hai"
       ]
     }
   ];
