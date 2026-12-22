@@ -1260,3 +1260,84 @@ footer{border-top:1px solid #f0e3e1;max-width:1180px;margin:auto;padding:25px 28
     ) scale(0.65) rotate(720deg);
   }
 }
+
+
+
+/* BIRTHDAY MEMORIES SECTION */
+
+.birthday-memories-section {
+  position: relative;
+  text-align: center;
+  padding: 65px 25px;
+  margin: 50px auto;
+  max-width: 850px;
+  border-radius: 28px;
+  background: linear-gradient(
+    135deg,
+    #fff0f5,
+    #fffaf0,
+    #f3efff
+  );
+  border: 1px solid rgba(220, 160, 190, 0.3);
+  box-shadow: 0 12px 35px rgba(150, 100, 130, 0.10);
+  overflow: hidden;
+}
+
+.birthday-memories-section h3 {
+  font-size: clamp(25px, 4vw, 36px);
+  color: #76516f;
+  line-height: 1.4;
+  margin: 18px 0;
+}
+
+.birthday-memories-section h3 em {
+  color: #c46b91;
+}
+
+.birthday-memories-section p {
+  max-width: 550px;
+  margin: 15px auto 25px;
+  color: #777;
+  line-height: 1.8;
+}
+
+.birthday-memories-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 15px 28px;
+  border-radius: 50px;
+  background: linear-gradient(135deg, #d77ba5, #9874bd);
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+  box-shadow: 0 7px 18px rgba(190, 110, 160, 0.25);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.birthday-memories-btn:hover {
+  box-shadow: 0 10px 25px rgba(190, 110, 160, 0.35);
+}
+
+.birthday-memories-section small {
+  display: block;
+  margin-top: 20px;
+  color: #9b8495;
+  font-size: 12px;
+}
+
+@media (max-width: 600px) {
+  .birthday-memories-section {
+    padding: 45px 18px;
+    margin: 30px 15px;
+  }
+
+  .birthday-memories-btn {
+    padding: 13px 22px;
+    font-size: 14px;
+  }
+}
+

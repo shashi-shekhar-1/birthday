@@ -761,6 +761,40 @@ export default function App() {
           </section>
 
 
+{/* BIRTHDAY MEMORIES SECTION */}
+<section className="birthday-memories-section">
+  <div className="message-her-icon">📸</div>
+
+  <span className="eyebrow">
+    Ye Lo Birtday ka photos aur memories
+  </span>
+
+  <h3>
+    The Birthday Isn't Over Yet...
+    <br />
+    <em>More memories await! </em>
+  </h3>
+
+  <p>
+    The celebrations may be over, but the memories
+    are here to stay. 🥹
+  </p>
+
+  <motion.a
+    href="https://drive.google.com/drive/folders/1r_uW7Soxc0S5qzfRORqgm_xnFvTn88j3"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="birthday-memories-btn"
+    whileHover={{ scale: 1.06, y: -4 }}
+    whileTap={{ scale: 0.96 }}
+  >
+    Open Birthday Memories 📷
+  </motion.a>
+
+  <small>
+    A collection of moments, smiles and memories. 😊
+  </small>
+</section>
 
 
 
@@ -798,6 +832,11 @@ export default function App() {
     Don't worry, no right or wrong answers. Just be yourself. 
   </small>
 </section>
+
+
+
+
+
 
 
           {/* FOOTER */}
