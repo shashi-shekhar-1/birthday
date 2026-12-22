@@ -818,7 +818,7 @@ export default function App() {
   </p>
 
   <motion.a
-    href="https://docs.google.com/forms/d/e/1FAIpQLSd4LI0cY1KJdEd9xDssu4-di2BG0L3rSuwLTTAWhHOqpGy3qQ/viewform?usp=publish-editor"
+    href=""
     target="_blank"
     rel="noopener noreferrer"
     className="message-her-btn"
