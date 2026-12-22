@@ -800,7 +800,7 @@ export default function App() {
 
 
 
-{/* Feedback Form Section */}
+{/* Feedback Form Section
 <section className="message-her-section">
   <div className="message-her-icon">😊</div>
 
@@ -818,7 +818,7 @@ export default function App() {
   </p>
 
   <motion.a
-    href=""
+    href="https://docs.google.com/forms/d/e/1FAIpQLSd4LI0cY1KJdEd9xDssu4-di2BG0L3rSuwLTTAWhHOqpGy3qQ/viewform?usp=publish-editor"
     target="_blank"
     rel="noopener noreferrer"
     className="message-her-btn"
@@ -831,7 +831,7 @@ export default function App() {
   <small>
     Don't worry, no right or wrong answers. Just be yourself. 
   </small>
-</section>
+</section> */}
 
 
 
